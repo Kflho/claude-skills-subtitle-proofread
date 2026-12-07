@@ -23,7 +23,7 @@ file next to ``local.json``::
           "subtitles": {
             "input_dir": "data/ja",            # relative to the project root
             "output_dir": "data/zh",
-            "reference_dir": "bin/reference_docs/参考字幕"
+            "reference_dir": "docs/reference_docs/参考字幕"
           },
           "bili23": {"source_url": "", "download_dir": ""},
           "notes": []

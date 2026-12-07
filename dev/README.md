@@ -1,7 +1,7 @@
 # sk_01 开发者文档（已并入主仓库）
 
 这是 `subtitle-proofread` skill 的开发者文档 / ADR / 研究 / 评测记录，
-现在**作为主仓库的 `sk_01_dev/` 子目录跟踪**（原来的独立本地仓库已并入，历史见
+现在**作为主仓库的 `dev/` 子目录跟踪**（原来的独立本地仓库已并入，历史见
 `projects/sk_01_dev_backup.bundle`）。
 
 skill 本体仍然只保留用户上手文档（`SKILL.md`、`README.md`、`references/`）；
@@ -11,10 +11,11 @@ skill 本体仍然只保留用户上手文档（`SKILL.md`、`README.md`、`refe
 
 | 路径 | 内容 |
 |---|---|
-| `docs/` | ADR、技术路线、研究/控制实验、评测、翻译架构、删除审计 |
-| `docs/translation-research-2026-10.md` | AI 翻译文献/上下文/默认启发式实验结论 |
+| `technical_solution_docs/` | ADR、技术路线、研究/控制实验、评测、翻译架构、删除审计 |
+| `dialogues/` | 开发日志（迭代记录） |
+| `troubleshooting.md` | 问题与错误记录 |
+| 其余 `.md` | agent 项目文档：脚本总览、数据流、各 pipeline 说明、维护铁律 |
 | `CONTEXT.md` | 开发上下文、模块地图、当前测试/覆盖 |
-| `dev/` | 本地维护笔记（长文、坑、维护铁律） |
 | `LOCAL_ENV.md` | 本机软件/模型/API 配置（无密钥值；**被 .gitignore 忽略，只在本机**） |
 
 ## 铁律

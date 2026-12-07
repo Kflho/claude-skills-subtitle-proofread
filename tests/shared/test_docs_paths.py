@@ -27,7 +27,7 @@ def test_synced_docs_have_no_machine_paths():
 def test_synced_docs_do_not_embed_dev_tree_paths():
     offenders = []
     for path in DOCS:
-        if 'sk_01_dev/' in _text(path):
+        if 'dev/' in _text(path):
             offenders.append(path.name)
     assert not offenders, offenders
 

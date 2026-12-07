@@ -78,8 +78,8 @@ description: 字幕任务统一入口：调研 → 资源获取 → 转录打轴
 
 ### 段 0：调研（跑 ASR 前）
 
-1. 四类字幕站各查一遍，结论写进项目 `bin/reference_docs/字幕调研.md`；日文字幕优先，可当源语言，中文字幕只作译名 / 术语对照。
-2. 建 `bin/reference_docs/<作品>_外部参考.md`：故事背景与整体梗概、单集梗概、人名读音与招式、OP/ED 歌词、集号与时代语体。单集梗概最省的办法是抽片尾「次回予告」。
+1. 四类字幕站各查一遍，结论写进项目 `docs/reference_docs/字幕调研.md`；日文字幕优先，可当源语言，中文字幕只作译名 / 术语对照。
+2. 建 `docs/reference_docs/<作品>_外部参考.md`：故事背景与整体梗概、单集梗概、人名读音与招式、OP/ED 歌词、集号与时代语体。单集梗概最省的办法是抽片尾「次回予告」。
 3. 定翻译调子：由背景定整体语体、由人物定各自台词口吻，写成正面指引；配事后 `style_lint` 检测与定向改写（[design/style-context.md](references/design/style-context.md)）。
 4. 专名表初版：`data/glossaries/<series>.series.json`；读音进同目录 `.meta.json` 的 `readings` + `canonical_ja`。
 

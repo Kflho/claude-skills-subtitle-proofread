@@ -8,7 +8,7 @@ htmlcov/
 coverage.xml
 
 # 本机配置（绝对路径、API 来源）：只在本机保存，不随仓库分发
-sk_01_dev/LOCAL_ENV.md
+dev/LOCAL_ENV.md
 
 # harness 本机配置（含密钥，绝不入库）
 local.json
@@ -24,8 +24,8 @@ projects_registry.json
 eval/manifest.*.json
 !eval/manifest.example.json
 
-# kf-personal-service 的 skill 验证台账（manage.py record）
-/dev/
+# 本机临时产物（dev/ 下的开发文档要提交）
+/dev/temp/
 
 # pytest 缓存（指到项目 dev/ 也行，但别让它进版本库）
 .pytest_cache/

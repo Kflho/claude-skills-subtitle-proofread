@@ -69,5 +69,5 @@
   后一条被推移好几秒（实测 EP003 因此出现 4 s 假位移）。碰撞时优先裁前一条的
   尾巴，裁不动就留 0.2–0.5 s 重叠。
 - 输出目录跟随 `lib/project_paths.py`：有 `data/` 的项目写 `data/temp`、
-  `data/reports`，成品进 `bin/exports/<YYMMDD>/`。
+  `data/reports`，成品进 `outputs/<YYMMDD>/`。
 

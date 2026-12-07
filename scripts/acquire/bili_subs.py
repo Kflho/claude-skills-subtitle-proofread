@@ -14,7 +14,7 @@ and the project falls back to ASR + translation.
 
 Output goes to the project's reference directory (``subtitles.reference_dir`` in
 the project's ``projects_registry.json`` entry, default
-``bin/reference_docs/参考字幕``), raw JSON alongside.
+``docs/reference_docs/参考字幕``), raw JSON alongside.
 
     python scripts/acquire/bili_subs.py --bvid BV... --project <project> --check
     python scripts/acquire/bili_subs.py --bvid BV... --project <project>

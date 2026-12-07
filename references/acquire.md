@@ -68,7 +68,7 @@ python scripts/lib/media_paths.py --check --series "<系列名>" --media-type tv
     "series": "<系列名>",
     "media_type": "tv",
     "subtitles": {
-      "reference_dir": "bin/reference_docs/参考字幕",
+      "reference_dir": "docs/reference_docs/参考字幕",
       "input_dir": "data/ja",
       "output_dir": "data/zh"
     }
@@ -170,7 +170,7 @@ python scripts/acquire/bili_subs.py --bvid BV... --check
 python scripts/acquire/bili_subs.py --bvid BV... --project "<项目根>"
 ```
 
-输出到 `subtitles.reference_dir`（默认 `bin/reference_docs/参考字幕`），原始 JSON 落在
+输出到 `subtitles.reference_dir`（默认 `docs/reference_docs/参考字幕`），原始 JSON 落在
 旁边的 `raw/`。`--include-ai` 只在用户明确要求时用。
 
 > 判定依据是接口字段，偶尔会抖（同一条投稿两次查询返回的人工轨可能不同）；
@@ -180,7 +180,7 @@ python scripts/acquire/bili_subs.py --bvid BV... --project "<项目根>"
 
 1. `bili23.py download ... --media-type ... ` 写进库目录；
 2. 视频留在库里，`--video-dir` 指向它，**不复制进项目**；
-3. 参考字幕进 `bin/reference_docs/参考字幕/`，转写在 `data/ja/`，译文在 `data/zh/`；
+3. 参考字幕进 `docs/reference_docs/参考字幕/`，转写在 `data/ja/`，译文在 `data/zh/`；
 4. 正常跑 `run_all.py` / `translate_srt.py` / `video_to_zh.py`。
 
 ## 9. 已知限制

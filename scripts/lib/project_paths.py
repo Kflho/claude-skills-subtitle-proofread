@@ -5,8 +5,8 @@ The house convention (see the 阿童木 project heading 目录约定) is:
 
     <project>/data/temp/     one-off intermediates (scans, ASR, anchors)
     <project>/data/reports/  generated reports
-    <project>/bin/exports/   deliverables, one dated dir per release
-    <project>/bin/reference_docs/  inputs (reference subtitles, source subs)
+    <project>/outputs/   deliverables, one dated dir per release
+    <project>/docs/reference_docs/  inputs (reference subtitles, source subs)
 
 Older projects keep ``temp/`` and ``reports/`` at the project root.  So the
 rule is: **if ``<project>/data`` exists, write under it; otherwise fall back to
@@ -57,16 +57,16 @@ def review_dir(project_dir: str | None = None) -> str:
 
 
 def exports_root(project_dir: str | None = None) -> str:
-    """``bin/exports`` — deliverables live in dated subdirectories."""
+    """``outputs`` — deliverables live in dated subdirectories."""
     return os.path.join(project_root(project_dir), 'bin', 'exports')
 
 
 def export_dir(project_dir: str | None = None, stamp: str | None = None) -> str:
-    """Dated release directory, e.g. ``bin/exports/261021``."""
+    """Dated release directory, e.g. ``outputs/261021``."""
     stamp = stamp or date.today().strftime('%y%m%d')
     return os.path.join(exports_root(project_dir), stamp)
 
 
 def reference_docs(project_dir: str | None = None) -> str:
-    """``bin/reference_docs`` — inputs such as reference subtitles."""
+    """``docs/reference_docs`` — inputs such as reference subtitles."""
     return os.path.join(project_root(project_dir), 'bin', 'reference_docs')

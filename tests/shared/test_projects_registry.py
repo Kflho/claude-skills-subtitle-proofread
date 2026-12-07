@@ -69,7 +69,7 @@ def test_media_paths_reads_registry(registry, tmp_path):
         project, series='赤胴铃之助', media_type='tv',
         video_dir=str(tmp_path / 'videos' / '赤胴铃之助'),
         subtitles={'input_dir': 'data/ja', 'output_dir': 'data/zh',
-                   'reference_dir': 'bin/reference_docs/参考字幕'})
+                   'reference_dir': 'docs/reference_docs/参考字幕'})
     assert media_paths.project_video_dir(str(project)) == str(
         tmp_path / 'videos' / '赤胴铃之助')
     assert media_paths.input_subs_dir(str(project)) == str(project / 'data' / 'ja')

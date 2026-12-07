@@ -42,7 +42,7 @@ ASR 只能回答第一层。名字、招式、歌词、集号、时代用语一�
 
 ```bash
 # 上游结构：页数、每页时长、有没有字幕（无字幕 = 只能 ASR）
-python scripts/acquire/bili_meta.py --bvid BV... --out bin/reference_docs/bili_meta.json
+python scripts/acquire/bili_meta.py --bvid BV... --out docs/reference_docs/bili_meta.json
 ```
 
 搜索句式（一次查一类，别混）：
@@ -58,7 +58,7 @@ python scripts/acquire/bili_meta.py --bvid BV... --out bin/reference_docs/bili_m
 
 ## 落地
 
-1. 建 `bin/reference_docs/<作品>_外部参考.md`：来源链接 + 抓到的原文 + 缺口；
+1. 建 `docs/reference_docs/<作品>_外部参考.md`：来源链接 + 抓到的原文 + 缺口；
 2. 名字与招式 → `data/glossaries/<series>.series.json`（扁平 ja→zh）；
 3. 读音 → 同目录 `.meta.json` 的 `readings` + `canonical_ja`；
 4. 歌词 → `.meta.json` 的 `op_map`（逐句原文→译文），交给 `oped_fixer` /

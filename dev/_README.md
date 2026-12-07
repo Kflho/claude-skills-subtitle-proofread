@@ -17,19 +17,16 @@
 | [`translation-pipeline.md`](translation-pipeline.md) | 集内并行、LLM 模型名/token 陷阱、验证、百度 legacy |
 | [`troubleshooting.md`](troubleshooting.md) | 编码探测、LLM 空 content、glossary 回显、OP/ED 误伤、ASS 写出、Whisper 时间戳 |
 | [`maintenance.md`](maintenance.md) | 维护铁律：改 SRT/skill 前 git 备份；开发者模式行为要求 |
-| [`iteration-log.md`](iteration-log.md) | 迭代记录 |
+| [`dialogues/iteration-log.md`](dialogues/iteration-log.md) | 迭代记录 |
+| [`technical_solution_docs/`](technical_solution_docs/) | ADR、技术路线、评测方案、审计记录 |
 
 ## 边界
 
-- `dev/` 是本地开发文档；`SKILL.md` 不链接它们（skill 运行时不需要）。
-- 目前 `.gitignore` 忽略 `dev/`；以下文件已显式跟踪：
-  `_README.md`、`maintenance.md`、`technical-details.md`、`whisper-pipeline.md`、
-  `noun-extraction.md`、`translation-pipeline.md`、`troubleshooting.md`、
-  `iteration-log.md`。其余新文件要进 git 需 `git add -f`。
+- `dev/` 是开发文档，提交到 Git；`SKILL.md` 不链接它们（skill 运行时不需要）。
+- `dev/temp/` 是临时产物，进 `.gitignore`，任务结束清空。
+- `docs/reference_docs/` 是参考资料（调研、外部规范），与开发文档分开。
 - `references/` 是随 skill 分发的 AI 参考文档（命令参考、工作流、初始化），
   不要往 `references/` 塞开发者实现细节。
-- `docs/` 是**受 git 跟踪**的开发者文档（ADR、技术路线、进度），与 `dev/` 的区别：
-  `docs/` 可随仓库评审/追溯，`dev/` 是本地工作笔记。
 
 ## 写作规则
 

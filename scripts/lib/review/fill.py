@@ -9,7 +9,7 @@ Who gets asked (see ``lib/review/pack.py``):
   comparable length) or ``route=delete`` (very short unmatched cue).
 
 Timing is **not** the model's job.  ``route=time`` cues are never sent: the
-experiment in ``sk_01_dev/docs/review-ai-fill.md`` shows model-driven boundary
+experiment in ``references/design/review-ai-fill.md`` shows model-driven boundary
 moves follow ASR bias and make correct cues worse; the L0 rules own the
 timeline.  (The external post-processing protocol in the research links makes
 the same choice: the model must not write times.)

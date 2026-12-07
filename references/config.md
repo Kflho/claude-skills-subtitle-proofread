@@ -67,7 +67,7 @@ python scripts/lib/media_paths.py --check        # 打印本机解析结果
       "target_lang": "zh-CN",
       "video_dir": "",
       "subtitles": {
-        "reference_dir": "bin/reference_docs/参考字幕",
+        "reference_dir": "docs/reference_docs/参考字幕",
         "input_dir": "data/ja",
         "output_dir": "data/zh"
       },
@@ -80,7 +80,7 @@ python scripts/lib/media_paths.py --check        # 打印本机解析结果
 - `series` / `media_type` / `category`：决定从 `paths.media` 推哪个视频目录；
 - `video_dir`：**只在目录不符合库规则时写**（嵌在合集里的、发布组命名的），
   相对路径按项目根解析；
-- `subtitles.*`：相对项目根，留空就用 `data/ja`、`data/zh`、`bin/reference_docs/参考字幕`；
+- `subtitles.*`：相对项目根，留空就用 `data/ja`、`data/zh`、`docs/reference_docs/参考字幕`；
 - `bili23.download_dir` 由 `set-download-path --project` 写入，`--scope global` 才落
   `local.json`。
 
@@ -100,8 +100,8 @@ python scripts/lib/projects_registry.py       # 看登记表（--project <dir> �
 
 ## 2. 项目文件夹里放什么
 
-只放内容和文档：`data/ja`、`data/zh`、`data/reports`、`bin/reference_docs`、
-`bin/exports`、`CLAUDE.md`。**不再有 `project.json`**；想改系列名/类型/风格/目录覆盖，
+只放内容和文档：`data/ja`、`data/zh`、`data/reports`、`docs/reference_docs`、
+`outputs`、`CLAUDE.md`。**不再有 `project.json`**；想改系列名/类型/风格/目录覆盖，
 改 `projects_registry.json`，然后重跑 `projects_index.py` 看解析结果。
 
 ## 3. 取值优先级
@@ -166,8 +166,8 @@ python scripts/config/audit.py --skill <skill-dir> [--project <project-dir>]
 
 ```text
 <project>/
-  bin/reference_docs/   输入资料（参考字幕、源字幕、外部参考）
-  bin/exports/<YYMMDD>/ 成品，一次发布一个日期目录；同名 zip 放旁边
+  docs/reference_docs/   输入资料（参考字幕、源字幕、外部参考）
+  outputs/<YYMMDD>/ 成品，一次发布一个日期目录；同名 zip 放旁边
   data/temp/            一次性中间产物（scans/、ASR、锚点、缓存）
   data/reports/         生成的报告（问题解决报告.md、proper-nouns.md、manual-review/）
   data/glossaries/      词表
@@ -176,4 +176,4 @@ python scripts/config/audit.py --skill <skill-dir> [--project <project-dir>]
 
 `lib/project_paths.py` 是唯一路径入口：项目下有 `data/` 就写 `data/temp`、`data/reports`；
 没有就退回旧布局 `temp/`、`reports`。新建项目先 `mkdir data` 再跑管线；成品只进
-`bin/exports/<日期>/`，发布目录只读，要改动就新建日期目录。
+`outputs/<日期>/`，发布目录只读，要改动就新建日期目录。

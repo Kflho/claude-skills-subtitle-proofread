@@ -38,7 +38,7 @@
 python "<scripts-dir>/acquire/subs_search.py" sites      # 站点、语种、自动化程度
 python "<scripts-dir>/acquire/subs_search.py" search -q "<日文原名>" # 跑能自动检索的站
 python "<scripts-dir>/acquire/subs_search.py" plan -q "<日文原名>" \
-  --out "bin/reference_docs/字幕调研.md" --json "data/temp/subs_search.json"
+  --out "docs/reference_docs/字幕调研.md" --json "data/temp/subs_search.json"
 ```
 
 > **本机网络坑（实测）**：Clash TUN 开的 fake-IP 会让内置抓取工具把站点解析成
@@ -46,7 +46,7 @@ python "<scripts-dir>/acquire/subs_search.py" plan -q "<日文原名>" \
 > `pwsh` + `Invoke-WebRequest`/`curl.exe` 走系统代理实测，并拿 `example.com`
 > 做对照。写进结论时要区分「站点没有」和「本机没打通」。
 
-**判定与记录**：查到/查不到都要落盘到项目 `bin/reference_docs/`（通常写进
+**判定与记录**：查到/查不到都要落盘到项目 `docs/reference_docs/`（通常写进
 `<作品>_外部参考.md` 的「字幕可用性」一节）：哪些站查了、结果是什么、缺口是什么。
 后续任何一步怀疑「名字为什么这么写」时，先回来看这张表。
 
@@ -58,7 +58,7 @@ python "<scripts-dir>/acquire/subs_search.py" plan -q "<日文原名>" \
 集号对照、时代用语、上游结构化元数据）与可信度阶梯，全部在
 [external-references.md](external-references.md)：**查什么、去哪查、写进哪里、常见坑**。
 
-产出：`bin/reference_docs/<作品>_外部参考.md`。这一份是后面所有专名与 OP/ED 定稿的
+产出：`docs/reference_docs/<作品>_外部参考.md`。这一份是后面所有专名与 OP/ED 定稿的
 依据，缺口也要写进去（哪些没查到、用什么替代）。
 
 ### 2.1 三层剧情材料，各有各的来处
@@ -117,7 +117,7 @@ python "<scripts-dir>/acquire/subs_search.py" plan -q "<日文原名>" \
 ## 5. 完成判据
 
 - [ ] 四类字幕站都查过，结果（有/无/语种/版本）写进档案；
-- [ ] `bin/reference_docs/<作品>_外部参考.md` 含作品版本、人物、读音、OP/ED、集号映射；
+- [ ] `docs/reference_docs/<作品>_外部参考.md` 含作品版本、人物、读音、OP/ED、集号映射；
 - [ ] 同一份档案里有**整体故事背景 + 整体梗概**（原创篇标分界）、**单集梗概**（次回予告或台本）；
 - [ ] **翻译调子写成正面指引**（人物口吻 + 时代词译法），落在档案「语体与翻译口吻」与
       `.meta.json` 的 `style`，没有堆禁用词清单；

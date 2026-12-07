@@ -22,7 +22,7 @@ Why this exists
 
     python scripts/acquire/subs_search.py sites
     python scripts/acquire/subs_search.py plan -q "赤き血のイレブン" \\
-        --out bin/reference_docs/字幕调研.md --json data/temp/subs_search.json
+        --out docs/reference_docs/字幕调研.md --json data/temp/subs_search.json
     python scripts/acquire/subs_search.py search -q "Frieren" --limit 5
 """
 

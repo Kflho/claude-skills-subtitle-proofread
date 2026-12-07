@@ -107,7 +107,7 @@ LLM_REASONING_EFFORT = os.environ.get('LLM_REASONING_EFFORT', 'none')
 #                          is rewritten or deleted;
 #   'keep,delete'          also allow removing noise cues;
 #   'keep,delete,rewrite'  also allow boundary moves and text replacement.
-# EP001 experiments (sk_01_dev/docs/review-ai-fill.md): rewrites driven by ASR
+# EP001 experiments (references/design/review-ai-fill.md): rewrites driven by ASR
 # evidence moved correct cues AWAY from the CC standard (47/48 changed cues
 # worse, P90 0 → 1692 ms) and delete decisions removed 8–9 real short lines.
 # So the safe default is triage; the other rights are opt-in only.

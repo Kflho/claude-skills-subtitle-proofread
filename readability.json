@@ -1,6 +1,6 @@
 {
   "skip": [
-    "sk_01_dev/",
+    "dev/",
     "eval/reports/"
   ],
   "allow": []
